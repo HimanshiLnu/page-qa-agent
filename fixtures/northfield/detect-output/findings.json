@@ -1,0 +1,129 @@
+{
+  "url": "http://localhost:8000/demo/northfield/",
+  "checked_at": "2026-12-07T16:47:56",
+  "views": {
+    "desktop": {
+      "width": 1366,
+      "height": 768
+    },
+    "phone": {
+      "device": "iPhone 13",
+      "width": 390,
+      "height": 664
+    }
+  },
+  "links": [
+    {
+      "id": "L1",
+      "href": "./",
+      "text": "logo_final_v2.png",
+      "status": "ok",
+      "code": 200,
+      "views": [
+        "desktop",
+        "phone"
+      ],
+      "region": "header",
+      "above_fold": {
+        "desktop": true,
+        "phone": true
+      }
+    },
+    {
+      "id": "L2",
+      "href": "open-house/register.html",
+      "text": "Register for Open House",
+      "status": "ok",
+      "code": 200,
+      "views": [
+        "desktop"
+      ],
+      "region": "nav",
+      "above_fold": {
+        "desktop": true
+      }
+    },
+    {
+      "id": "L3",
+      "href": "admissions/financial-aid.html",
+      "text": "FAFSA and financial aid",
+      "status": "ok",
+      "code": 200,
+      "views": [
+        "desktop",
+        "phone"
+      ],
+      "region": "main",
+      "above_fold": {
+        "desktop": true,
+        "phone": true
+      }
+    },
+    {
+      "id": "L4",
+      "href": "http://localhost:8001/",
+      "text": "Our community partner",
+      "status": "couldnt_check",
+      "code": 403,
+      "views": [
+        "desktop",
+        "phone"
+      ],
+      "region": "footer",
+      "above_fold": {
+        "desktop": false,
+        "phone": false
+      }
+    },
+    {
+      "id": "L5",
+      "href": "register",
+      "text": "Register",
+      "status": "broken",
+      "code": 404,
+      "views": [
+        "phone"
+      ],
+      "region": "nav",
+      "above_fold": {
+        "phone": true
+      }
+    }
+  ],
+  "axe": [
+    {
+      "id": "A1",
+      "rule": "color-contrast",
+      "impact": "serious",
+      "selector": ".fine",
+      "html": "<p class=\"fine\">© 2026 Northfield College. All rights reserved.</p>",
+      "views": [
+        "desktop",
+        "phone"
+      ],
+      "region": "footer",
+      "above_fold": {
+        "desktop": false,
+        "phone": false
+      }
+    },
+    {
+      "id": "A2",
+      "rule": "image-alt",
+      "impact": "critical",
+      "selector": "img[src$=\"hero-campus.jpg\"]",
+      "html": "<img src=\"hero-campus.jpg\" width=\"1200\" height=\"480\">",
+      "views": [
+        "desktop",
+        "phone"
+      ],
+      "region": "main",
+      "above_fold": {
+        "desktop": true,
+        "phone": true
+      }
+    }
+  ],
+  "images": [],
+  "text": []
+}

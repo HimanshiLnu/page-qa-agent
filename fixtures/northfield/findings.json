@@ -1,0 +1,49 @@
+{
+  "url": "http://localhost:8000/demo/northfield/",
+  "checked_at": "2026-12-07T12:00:00",
+  "views": {
+    "desktop": {"width": 1366, "height": 768},
+    "phone": {"device": "iPhone 13", "width": 390, "height": 664}
+  },
+  "links": [
+    {"id": "L1", "href": "register", "text": "Register", "status": "broken", "code": 404,
+     "views": ["phone"], "region": "nav", "above_fold": {"phone": true}},
+    {"id": "L2", "href": "open-house/register.html", "text": "Register for Open House", "status": "ok", "code": 200,
+     "views": ["desktop"], "region": "nav", "above_fold": {"desktop": true}},
+    {"id": "L3", "href": "./", "text": "logo_final_v2.png", "status": "ok", "code": 200,
+     "views": ["desktop", "phone"], "region": "header", "above_fold": {"desktop": true, "phone": true}},
+    {"id": "L4", "href": "admissions/financial-aid.html", "text": "FAFSA and financial aid", "status": "ok", "code": 200,
+     "views": ["desktop", "phone"], "region": "main", "above_fold": {"desktop": true, "phone": true}},
+    {"id": "L5", "href": "http://localhost:8001/", "text": "Our community partner", "status": "couldnt_check", "code": 403,
+     "views": ["desktop", "phone"], "region": "footer", "above_fold": {"desktop": false, "phone": false}}
+  ],
+  "axe": [
+    {"id": "A1", "rule": "image-alt", "impact": "critical", "selector": "main .hero img",
+     "html": "<img src=\"hero-campus.jpg\">", "views": ["desktop", "phone"], "region": "main",
+     "above_fold": {"desktop": true, "phone": true}},
+    {"id": "A2", "rule": "color-contrast", "impact": "serious", "selector": "footer p.fine",
+     "html": "<p class=\"fine\">…</p>", "views": ["desktop", "phone"], "region": "footer",
+     "above_fold": {"desktop": false, "phone": false}}
+  ],
+  "images": [
+    {"id": "I1", "src": "logo_final_v2.png", "alt": "logo_final_v2.png", "crop": "img/I1.png",
+     "in_link": true, "nearby_text": "Spring Admisions Open House", "views": ["desktop", "phone"], "region": "header",
+     "selector": "header img"},
+    {"id": "I2", "src": "hero-campus.jpg", "alt": null, "crop": "img/I2.png",
+     "in_link": false, "nearby_text": "Spring Admisions Open House", "views": ["desktop", "phone"], "region": "main",
+     "selector": "div.hero img:nth-child(1)"},
+    {"id": "I3", "src": "divider-leaves.svg", "alt": "A decorative line of green and gold leaves that separates the event details from the schedule below",
+     "crop": "img/I3.png", "in_link": false, "nearby_text": "Schedule for the day", "views": ["desktop", "phone"], "region": "main",
+     "selector": "img.divider"}
+  ],
+  "text": [
+    {"id": "T1", "text": "Spring Admisions Open House", "region": "main", "selector": "h1"},
+    {"id": "T2", "text": "Visit Northfield College on Saturday, April 11, and meet our STEM faculty.", "region": "main", "selector": "main p.intro"},
+    {"id": "T3", "text": "Bring your questions about the FAFSA and financial aid.", "region": "main", "selector": "main p.aid"},
+    {"id": "T4", "text": "Schedule for the day", "region": "main", "selector": "main h2"},
+    {"id": "T5", "text": "© 2026 Northfield College. All rights reserved.", "region": "footer", "selector": "footer p.fine"},
+    {"id": "T6", "text": "9:30 a.m. Check-in and coffee in the Student Center", "region": "main", "selector": "ol.schedule li:nth-child(1)"},
+    {"id": "T7", "text": "10:00 a.m. Welcome from the Dean of Admissions", "region": "main", "selector": "ol.schedule li:nth-child(2)"},
+    {"id": "T8", "text": "11:00 a.m. Campus tours and lab visits", "region": "main", "selector": "ol.schedule li:nth-child(3)"}
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spring Open House · Northfield College</title>
+  <!--
+    DEMO PAGE for Page QA Agent. Northfield College is fictional.
+    Problems are planted on purpose (see demo/README.md). Do not fix them.
+  -->
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: #1f2a24; background: #ffffff; line-height: 1.5; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: #1e4d36; }
+    header a { display: inline-block; }
+    header img { display: block; height: 48px; width: auto; }
+    nav a { color: #ffffff; text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+    nav.desktop-nav a { margin-left: 20px; }
+    nav.desktop-nav a.cta { background: #e2b33c; color: #1f2a24; padding: 8px 16px; border-radius: 4px; }
+    nav.phone-menu { display: none; }
+    main { max-width: 960px; margin: 0 auto; padding: 0 24px 32px; }
+    .hero img { display: block; width: 100%; height: auto; margin-top: 24px; border-radius: 6px; }
+    h1 { font-size: 2.2rem; margin: 24px 0 8px; color: #1e4d36; }
+    h2 { color: #1e4d36; margin-top: 8px; }
+    .aid-link a { color: #1e4d36; font-weight: bold; }
+    .divider { display: block; width: 100%; max-width: 480px; height: auto; margin: 28px auto; }
+    ol.schedule { padding-left: 20px; }
+    ol.schedule li { margin: 6px 0; }
+    footer { border-top: 1px solid #d9d9d9; padding: 16px 24px; font-family: Arial, Helvetica, sans-serif; font-size: 0.9rem; }
+    footer .partners a { color: #1e4d36; }
+    /* Planted: grey on white, about 2.3:1, below the 4.5:1 WCAG AA minimum. */
+    footer p.fine { color: #aaaaaa; }
+
+    /* Phone: the desktop nav is hidden and a phone menu shows instead. */
+    @media (max-width: 768px) {
+      nav.desktop-nav { display: none; }
+      nav.phone-menu { display: block; background: #163a29; padding: 10px 24px; }
+      nav.phone-menu a { display: inline-block; margin-right: 18px; padding: 6px 0; }
+      h1 { font-size: 1.7rem; }
+      header { padding: 10px 16px; }
+      header img { height: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="./"><img src="logo_final_v2.png" alt="logo_final_v2.png" width="200" height="60"></a>
+    <nav class="desktop-nav" aria-label="Main">
+      <a href="#schedule">Schedule</a>
+      <a class="cta" href="open-house/register.html">Register for Open House</a>
+    </nav>
+  </header>
+  <!-- Planted: the phone menu's Register points at a page that does not exist (404). -->
+  <nav class="phone-menu" aria-label="Phone menu">
+    <a href="#schedule">Schedule</a>
+    <a href="register">Register</a>
+  </nav>
+
+  <main>
+    <!-- Planted: the hero image has no alt attribute at all. -->
+    <div class="hero">
+      <img src="hero-campus.jpg" width="1200" height="480">
+    </div>
+
+    <!-- Planted: "Admisions" is a real typo. Northfield, STEM and FAFSA are not. -->
+    <h1>Spring Admisions Open House</h1>
+    <p class="intro">Visit Northfield College on Saturday, April 11, and meet our STEM faculty.</p>
+    <p class="aid">Bring your questions about the FAFSA and financial aid.</p>
+    <p class="aid-link"><a href="admissions/financial-aid.html">FAFSA and financial aid</a></p>
+
+    <!-- Planted: a purely decorative image with long alt text (it should have alt=""). -->
+    <img class="divider" src="divider-leaves.svg" alt="A decorative line of green and gold leaves that separates the event details from the schedule below" width="480" height="40">
+
+    <h2 id="schedule">Schedule for the day</h2>
+    <ol class="schedule">
+      <li>9:30 a.m. Check-in and coffee in the Student Center</li>
+      <li>10:00 a.m. Welcome from the Dean of Admissions</li>
+      <li>11:00 a.m. Campus tours and lab visits</li>
+    </ol>
+  </main>
+
+  <footer>
+    <!-- Planted: the partner site refuses automated requests (403): blocked, not broken. -->
+    <p class="partners"><a href="http://localhost:8001/">Our community partner</a></p>
+    <p class="fine">© 2026 Northfield College. All rights reserved.</p>
+  </footer>
+</body>
+</html>

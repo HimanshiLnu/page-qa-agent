@@ -1,0 +1,3 @@
+# Allow-list for the Northfield demo page only: words that are not typos.
+# Your own allowlist.txt starts empty. Add one word per line.
+Northfield
