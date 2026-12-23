@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "page_owner": "You can fix this",
+    "developer": "Needs a developer or whoever updates your site"
+  },
+  "kinds": {
+    "link_broken": {
+      "owner": "developer",
+      "owner_by_region": { "main": "page_owner", "other": "page_owner" },
+      "how": "Menus, headers and footers are usually set by the site's theme, not the page editor."
+    },
+    "link_mismatch":       { "owner": "developer", "how": "A link's address is set where the link was made: in the site's editor or its theme." },
+    "alt_missing":         { "owner": "page_owner", "how": "Add a short description of the image in its alt text field." },
+    "alt_weak":            { "owner": "page_owner", "how": "Replace the alt text with what the image shows or where the link goes." },
+    "alt_should_be_empty": { "owner": "page_owner", "how": "This image is decoration: clear its alt text so screen readers skip it." },
+    "typo":                { "owner": "page_owner", "how": "Correct the word in the page editor." },
+    "axe:color-contrast":  { "owner": "developer", "how": "Text colours usually come from the site's theme." },
+    "axe:link-name":       { "owner": "developer", "how": "A link has no text a screen reader can say." },
+    "axe:button-name":     { "owner": "developer", "how": "A button has no text a screen reader can say." },
+    "axe:label":           { "owner": "developer", "how": "A form field has no label." },
+    "axe:html-has-lang":   { "owner": "developer", "how": "The page does not say which language it is in." },
+    "axe_other":           { "owner": "developer", "how": "An accessibility rule failed in the page's code." }
+  }
+}

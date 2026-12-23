@@ -1,0 +1,11 @@
+{
+  "typos": [
+    {"word": "Admisions", "verdict": "typo", "suggestion": "Admissions", "note": "Misspelling in the page title."},
+    {"word": "FAFSA", "verdict": "name_or_brand", "note": "US federal student aid form."}
+  ],
+  "alt": [
+    {"image_id": "I1", "verdict": "weak", "suggested_alt": "Northfield College home", "saw_image": false},
+    {"image_id": "I2", "verdict": "missing", "suggested_alt": "Students walking across the Northfield campus", "saw_image": false},
+    {"image_id": "I3", "verdict": "should_be_empty", "suggested_alt": "", "saw_image": false}
+  ]
+}

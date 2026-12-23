@@ -1,0 +1,9 @@
+{
+  "name": "page-qa-report",
+  "private": true,
+  "description": "Pins cspell for the page-qa-report skill. Install with: npm ci (in this folder).",
+  "engines": { "node": ">=22.18.0" },
+  "devDependencies": {
+    "cspell": "10.7.0"
+  }
+}
